@@ -1,4 +1,4 @@
-###  Welcome to the Smart Learn Project!
+## Welcome to the Smart Learn Project!
 
 Smart Learn Project é um projeto de infraestrutura desenvolvido por mim [Dayana Aguiar](https://www.linkedin.com/in/aguiar-dayana/).
 
