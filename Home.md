@@ -1,9 +1,17 @@
-## Welcome to the Smart Learn Project!
+##  Sobre Mim
 
-Smart Learn Project é um projeto de infraestrutura desenvolvido por mim [Dayana Aguiar](https://www.linkedin.com/in/aguiar-dayana/).
+Olá, sou Dayana Aguiar!
+Sou uma profissional de TI com formação em Redes de Computadores e certificada em Azure, onde meu objetivo é continuar me especializando na área de Cloud Computing, agregando a cada dia mais conhecimentos da área Tech.
+Neste portfólio pretendo compartilhar os conhecimentos e descobertas que acumulei até aqui.
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c6571846-60aa-417e-82a3-36bc836ad5d0)
+##  Welcome to the SmartLearn Project!
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a83fcf2e-66be-4539-b777-259779b15d87)
+Este projeto é uma aplicação prática dos meus conhecimentos em Azure e infraestrutura local. Inclui recursos essenciais em nuvem, como Vnet, NSG, VM, Subnet, DNS, Storage Account e Azure Backup Vault, bem como uma infraestrutura on-premises com Windows Active Directory, AD Secundário e Políticas de Grupo (GPO). 
+Explore para ver como coloco na prática o que aprendi!
 
+### Índice
+* Azure
+* Windows Server
+* Linux
+* Firewall PfSense
 
