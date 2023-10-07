@@ -6,6 +6,15 @@ Nesta página vamos descrever todos os componentes do Microsoft Azure utilizados
 É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
 A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
+
+
+
+
+
+
 ## Virtual Network
 É um componente lógico do Azure onde podemos definir os endereçamento de rede que iremos utilizar.
 No SmartLearn Project utilizamos a faixa de endereçamento de rede 10.0.0.0/16, configurando também a Subnet 10.0.0.0/24 conforme mostrado nas imagens a seguir. 
