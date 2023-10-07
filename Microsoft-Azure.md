@@ -2,5 +2,27 @@
 
 Nesta página vamos descrever todos os componentes do Microsoft Azure utilizados no SmartLearn Project. Vale ter em mente que esta é uma documentação **As-Built**, portanto não irá conter uma descrição detalhada de cada recurso, apenas como ele foi configurado.
 
+## Resource Group
+É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
+A seguir as configurações do Resource Group _SmartLearnProject-rg_:
+
+## Virtual Network
+É um componente lógico do Azure onde podemos definir os endereçamento de rede que iremos utilizar.
+No SmartLearn Project utilizamos a faixa de endereçamento de rede 10.0.0.0/16, configurando também a Subnet 10.0.0.0/24 conforme mostrado nas imagens a seguir. 
+> ### Configurando DNS
+
+
+## Network Security Group (NSG)
+É um componente lógico de proteção de rede, onde podemos gerenciar e proteger as conexões de entrada e saída das redes (subnets) que relacionamos a ele.
+
+> ### Regras de entrada e saída iniciais
+
+## Virtual Machines
+> ###  Discos
+> ###  Rede
+> ###  
+
+
+
 
 
