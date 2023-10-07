@@ -12,6 +12,10 @@ A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/aaa06217-05c2-4bd4-baea-899bcc1ee2ab)
 
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/eabaec7c-f749-4ad5-ba91-8686921e7613)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bafa114b-4a48-469a-9c40-a966a93c6911)
+
 
 
 
