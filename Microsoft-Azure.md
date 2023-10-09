@@ -2,6 +2,10 @@
 
 Nesta página vamos descrever todos os componentes do Microsoft Azure utilizados no SmartLearn Project. Vale ter em mente que esta é uma documentação **As-Built**, portanto não irá conter uma descrição detalhada de cada recurso, apenas como ele foi configurado.
 
+## Azure Best Practices
+
+### Naming Convention 
+
 ## Resource Group
 É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
 A seguir as configurações do Resource Group _SmartLearnProject-rg_:
@@ -25,7 +29,11 @@ A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 ## Virtual Network
 É um componente lógico do Azure onde podemos definir os endereçamento de rede que iremos utilizar.
 No SmartLearn Project utilizamos a faixa de endereçamento de rede 10.0.0.0/16, configurando também a Subnet 10.0.0.0/24 conforme mostrado nas imagens a seguir. 
+
+
+
 > ### Configurando DNS
+
 
 
 ## Network Security Group (NSG)
@@ -34,9 +42,34 @@ No SmartLearn Project utilizamos a faixa de endereçamento de rede 10.0.0.0/16, 
 > ### Regras de entrada e saída iniciais
 
 ## Virtual Machines
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ef68d5c8-1e4f-4dea-97dc-ce33d302cb23)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/5afddbdf-9644-4204-885d-87638a5e37b2)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/06a499c4-7bc5-4645-b5f1-d3d185aef612)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/4a5c4d6a-bd8f-4a83-a812-0b29e5014ea6)
+
 > ###  Discos
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d1493d8a-a753-48f5-965c-bb5652cd8d08)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/f6f4033d-4b50-4735-a316-3054888e7ed4)
+
 > ###  Rede
-> ###  
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/1c06034c-0cfa-48fc-87e5-3f0bcdd12803)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/5225584a-fee3-41e4-92a2-1ab0400e6452)
+
+
+> ###  Tags
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b39fb771-3fce-4c4a-b424-23b89191785b)
+
+
+
 
 
 
