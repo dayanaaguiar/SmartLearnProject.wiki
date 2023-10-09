@@ -5,7 +5,7 @@
 Este projeto é uma aplicação prática dos meus conhecimentos em Azure e infraestrutura local. Inclui recursos essenciais em nuvem, como Vnet, NSG, VM, Subnet, DNS, Storage Account e Azure Backup Vault, bem como uma infraestrutura on-premises com Windows Active Directory, AD Secundário e Políticas de Grupo (GPO). 
 Explore para ver como coloco na prática o que aprendi!
 
-### Índice
+## Índice
 * [Microsoft Azure](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Azure)
 * [Microsoft Windows Server](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Windows-Server)
 * [Linux](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Linux)
