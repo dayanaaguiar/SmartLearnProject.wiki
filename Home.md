@@ -6,10 +6,10 @@ Este projeto é uma aplicação prática dos meus conhecimentos em Azure e infra
 Explore para ver como coloco na prática o que aprendi!
 
 ### Índice
-* Azure
-* Windows Server
-* Linux
-* Firewall PfSense
+* [Microsoft Azure](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Azure)
+* [Microsoft Windows Server](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Windows-Server)
+* [Linux](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Linux)
+* [Firewall](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Firewall)
 
 ##  Sobre Mim
 
