@@ -13,6 +13,6 @@ Explore para ver como coloco na prática o que aprendi!
 
 ##  Sobre Mim
 
-Olá, sou Dayana Aguiar!
+Olá, sou [Dayana Aguiar](https://www.linkedin.com/in/aguiar-dayana/)!
 Sou uma profissional de TI com formação em Redes de Computadores e certificada em Azure, onde meu objetivo é continuar me especializando na área de Cloud Computing, agregando a cada dia mais conhecimentos da área Tech.
 Neste portfólio pretendo compartilhar os conhecimentos e descobertas que acumulei até aqui.
