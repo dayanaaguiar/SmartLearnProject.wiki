@@ -219,5 +219,33 @@ Com o Active Directory (AD) instalado na VM DC02, adicionei o DC02 no dominio j�
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/6bc932d7-9722-4389-84bd-9d0cb409d89e)
 
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/95d480d5-f654-49aa-a911-d310f47f3df5)
+
+## Proibindo que usuários façam instalações
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/66e3c0f0-e797-4be2-98bf-54bdde8c3b5c)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/6ece5785-9256-4aac-af28-f6b57d66cbd5)
+
+## Habilitando a Group Policy Organization (GPO)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/43f08cd9-c0fd-45b5-a7dd-8bccbe0a10d4)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/100a5180-01fe-4214-b83d-ce9c422229cc)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/8bc5028b-9693-4a9e-ae9a-416a1b6cdfe7)
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/721db907-b964-4aaf-9da0-c452d828b57e)
+
+## Testando algumas Políticas Aplicadas
+
+Prompt de Comando
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b0bb3cf0-6bb7-4d05-ab59-3aa0f5f434aa)
+
+Instalação
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/3cc7b1f2-0dde-4aa5-965c-8d48591da3ad)
+
+Wallpaper
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c2b7857d-e4e3-4c9a-b173-a09260d3d978)
 
 
