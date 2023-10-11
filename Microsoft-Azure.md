@@ -42,6 +42,10 @@ No SmartLearn Project utilizamos a faixa de endereçamento de rede 10.0.0.0/16, 
 > ### Regras de entrada e saída iniciais
 
 ## Virtual Machines
+Fiz a criação de três VM's para desenvolver o projeto. 
+Segue abaixo uma tabela com as configurações básicas utilizadas e a seguir os screenshots da criação apenas da primeira VM.
+
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/18f25140-097e-4af7-99fc-0b463c5a6f23)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ef68d5c8-1e4f-4dea-97dc-ce33d302cb23)
 
