@@ -1,6 +1,6 @@
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c7a75af5-b6f2-4942-b0fb-621d473312ef)
 
-##  Welcome to the SmartLearn Project!
+##  Seja bem-vindo ao SmartLearn Project!
 
 Este projeto é uma aplicação prática dos meus conhecimentos em Azure e infraestrutura local. Inclui recursos essenciais em nuvem, como Vnet, NSG, VM, Subnet, DNS, Storage Account e Azure Backup Vault, bem como uma infraestrutura on-premises com Windows Active Directory, AD Secundário e Políticas de Grupo (GPO). 
 Explore para ver como coloco na prática o que aprendi!
