@@ -2,4 +2,4 @@ Nesta sessão iremos detalhar as configurações aplicadas no servidor Linux ded
 
 ## Redefinindo senha do usuário root
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ae05f34a-9c7f-4c6c-9c0d-9e0e9ffa6044)
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/329ab51a-f694-4633-9790-e1309fb23811)
