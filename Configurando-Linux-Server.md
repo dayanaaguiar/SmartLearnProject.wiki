@@ -8,3 +8,4 @@ Nesta sessão iremos detalhar as configurações aplicadas no servidor Linux ded
 ## Configurando área de trabalho no Linux
 
 Para facilitar a minha interação com o Linux, configurei a interface xfce4 de acordo com a documentação da Microsoft [neste link.](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/use-remote-desktop?tabs=azure-cli)
+
