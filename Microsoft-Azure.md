@@ -31,7 +31,7 @@ Estas tags podem ser utilizadas no Billing Dashboard para criar alertas de budge
 
 Project: SmartLearn
 
-Created_By: <Nome do Analista>
+Created_By: Dayana Aguiar
 
 
 ## Resource Group
