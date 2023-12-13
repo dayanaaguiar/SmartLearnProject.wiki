@@ -10,11 +10,16 @@ Quando estamos trabalhando com diversos recursos em Cloud, é essencial que os n
 
 Para o SmarLearn Project, adotamos a seguinte nomemclatura:
 
-Exemplo: _SLP-RecursoExemplo-01_
+Exemplo: **_SLP-RecursoExemplo-01_**
+
 Sendo:
-> **SLP** - Para identificar os recursos do projeto SmartLearn. 
-> **RecursoExemplo** - Para nomear o recurso de acordo com sua finalidade
-> 01 - Numero ordinal em caso de multiplos recursos com a mesma finalidade. 
+
+**SLP** - Para identificar os recursos do projeto SmartLearn. 
+
+**RecursoExemplo** - Para nomear o recurso de acordo com sua finalidade.
+
+**01** - Numero ordinal em caso de multiplos recursos com a mesma finalidade. 
+
 
 ### Tags 
 
@@ -22,10 +27,12 @@ Com a finalidade de agregar um pouco de FinOps ao projeto, utilizamos as tags pa
 
 Estas tags podem ser utilizadas no Billing Dashboard para criar alertas de budget, gerenciar os custos e etc. 
 
-Tags utilizadas
+**Tags utilizadas**
 
 Project: SmartLearn
+
 Created_By: <Nome do Analista>
+
 
 ## Resource Group
 É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
