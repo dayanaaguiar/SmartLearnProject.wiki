@@ -6,6 +6,27 @@ Nesta página vamos descrever todos os componentes do Microsoft Azure utilizados
 
 ### Naming Convention 
 
+Quando estamos trabalhando com diversos recursos em Cloud, é essencial que os nomes atribuidos aos recursos os identifiquem de forma lógica, de maneira que podemos saber se o recurso é de produção, qualidade ou desenvolvimento. 
+
+Para o SmarLearn Project, adotamos a seguinte nomemclatura:
+
+Exemplo: _SLP-RecursoExemplo-01_
+Sendo:
+> **SLP** - Para identificar os recursos do projeto SmartLearn. 
+> **RecursoExemplo** - Para nomear o recurso de acordo com sua finalidade
+> 01 - Numero ordinal em caso de multiplos recursos com a mesma finalidade. 
+
+### Tags 
+
+Com a finalidade de agregar um pouco de FinOps ao projeto, utilizamos as tags para facilitar a identificação dos recursos na perpectiva de custos, uma vez que podemos filtrar os recuros por tags e entender os custos aos recursos mapeados nestas tags. 
+
+Estas tags podem ser utilizadas no Billing Dashboard para criar alertas de budget, gerenciar os custos e etc. 
+
+Tags utilizadas
+
+Project: SmartLearn
+Created_By: <Nome do Analista>
+
 ## Resource Group
 É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
 A seguir as configurações do Resource Group _SmartLearnProject-rg_:
