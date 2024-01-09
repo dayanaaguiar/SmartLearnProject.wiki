@@ -9,7 +9,6 @@ Explore para ver como coloco na prática o que aprendi!
 * [Microsoft Azure](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Azure)
 * [Microsoft Windows Server](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Microsoft-Windows-Server)
 * [Linux](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Linux)
-* [Firewall](https://github.com/dayanaaguiar/SmartLearnProject/wiki/Firewall)
 
 ##  Sobre Mim
 
