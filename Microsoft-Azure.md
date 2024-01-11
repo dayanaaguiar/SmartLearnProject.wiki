@@ -38,6 +38,13 @@ Created_By: Dayana Aguiar
 É um contêiner onde você pode armazenar os recursos relacionados a uma solução no Azure.
 A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 
+Segue nas screenshots abaixo um step by step das configurações utilizadas:
+
+Step 1: Escolha uma assinatura.
+Step 2: Escolha um grupo de recursos existente ou crie um novo nesse passo, caso ainda não tenha criado um.
+Step 3: Escolha a região a região pretendida para a criação desse recurso.
+Step 4: Clique em avançar
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
