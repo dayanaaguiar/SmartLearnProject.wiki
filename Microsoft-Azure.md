@@ -23,7 +23,7 @@ Sendo:
 
 ### Tags 
 
-Com a finalidade de agregar um pouco de FinOps ao projeto, utilizamos as tags para facilitar a identificação dos recursos na perpectiva de custos, uma vez que podemos filtrar os recuros por tags e entender os custos aos recursos mapeados nestas tags. 
+Com a finalidade de agregar um pouco de FinOps ao projeto, utilizei as tags para facilitar a identificação dos recursos na perspectiva de custos, uma vez que podemos filtrar os recursos por tags e entender os custos aos recursos mapeados nestas tags. 
 
 Estas tags podem ser utilizadas no Billing Dashboard para criar alertas de budget, gerenciar os custos e etc. 
 
@@ -40,6 +40,7 @@ A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 
 Segue nas screenshots abaixo um step by step das configurações utilizadas:
 
+
 * Step 1: Escolha uma assinatura.
 * Step 2: Escolha um nome para o grupo de recursos, levando em conta a Naming Convention.
 * Step 3: Escolha a região a pretendida para a criação desse grupo de recursos.
@@ -47,7 +48,11 @@ Segue nas screenshots abaixo um step by step das configurações utilizadas:
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
 
+Abaixo, fiz o uso de tags alinhado ao nome e criação do projeto.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
+
+Passando pela validação clique em criar e aguarde o recursos ficar disponível.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bdc7827c-5e14-444f-9fb7-1d13b434fc20)
 
