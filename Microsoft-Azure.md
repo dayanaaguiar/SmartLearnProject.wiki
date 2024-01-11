@@ -42,7 +42,7 @@ Segue nas screenshots abaixo um step by step das configurações utilizadas:
 
 * Step 1: Escolha uma assinatura.
 * Step 2: Escolha um grupo de recursos existente ou crie um novo nesse passo, caso ainda não tenha criado um.
-* Step 3: Escolha a região a região pretendida para a criação desse recurso.
+* Step 3: Escolha a região a pretendida para a criação desse recurso.
 * Step 4: Clique em avançar
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
