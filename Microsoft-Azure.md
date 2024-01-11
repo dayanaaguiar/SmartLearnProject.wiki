@@ -29,9 +29,9 @@ Estas tags podem ser utilizadas no Billing Dashboard para criar alertas de budge
 
 **Tags utilizadas**
 
-Project: SmartLearn
+SmartLearn Project
 
-Created_By: Dayana Aguiar
+Created by Dayana Aguiar
 
 
 ## Resource Group
@@ -41,15 +41,15 @@ A seguir as configurações do Resource Group _SmartLearnProject-rg_:
 Segue nas screenshots abaixo um step by step das configurações utilizadas:
 
 * Step 1: Escolha uma assinatura.
-* Step 2: Escolha um grupo de recursos existente ou crie um novo nesse passo, caso ainda não tenha criado um.
-* Step 3: Escolha a região a pretendida para a criação desse recurso.
+* Step 2: Escolha um nome para o grupo de recursos, levando em conta a Naming Convention.
+* Step 3: Escolha a região a pretendida para a criação desse grupo de recursos.
 * Step 4: Clique em avançar
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/aaa06217-05c2-4bd4-baea-899bcc1ee2ab)
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bdc7827c-5e14-444f-9fb7-1d13b434fc20)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/eabaec7c-f749-4ad5-ba91-8686921e7613)
 
