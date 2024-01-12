@@ -128,6 +128,8 @@ Em "Opções de balanceamento de carga" escolhi nenhum.
 
 > ###  Tags
 
+Escolher tags que mais se identifique com o projeto e que facilite a identificação dos recursos na perspectiva de custos.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b39fb771-3fce-4c4a-b424-23b89191785b)
 
 ### Implantação Realizada
