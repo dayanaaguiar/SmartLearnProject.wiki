@@ -57,13 +57,6 @@ Passando pela validação clique em criar e aguarde o recursos ficar disponível
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/eabaec7c-f749-4ad5-ba91-8686921e7613)
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bafa114b-4a48-469a-9c40-a966a93c6911)
-
-
-
-
-
-
 
 ## Virtual Network
 É um componente lógico do Azure onde podemos definir os endereçamento de rede que iremos utilizar.
