@@ -49,7 +49,7 @@ Segue nas screenshots abaixo um step by step das configurações utilizadas:
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
 
-Abaixo, fiz o uso de tags alinhado ao nome e criação do projeto.
+Escolher tags que mais se identifique com o projeto e que facilite a identificação dos recursos na perspectiva de custos.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bdc7827c-5e14-444f-9fb7-1d13b434fc20)
 
@@ -79,7 +79,13 @@ Segue abaixo uma tabela com as configurações básicas utilizadas e a seguir os
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a145ea66-e054-418a-be21-98a77713bf66)
 
+Step 1: Clique em criar uma máquina virtual
+Step 2: Clique na opção de Máquina virtual do Azure para criarmos uma VM do zero.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ef68d5c8-1e4f-4dea-97dc-ce33d302cb23)
+
+Na screenshot abaixo, escolhi o grupo de recursos que criamos na etapa anterior, criei um nome para a VM de acordo com a Naming Convention, região escolhida foi East US, levando em consideração o custo. Na opção de disponibilidade e Tipo de segurança, deixei sem nenhuma redundância e padrão, respectivamente, por se tratar apenas de um projeto para estudos e treino.
+No Campo "Imagem", escolhi Windows Servers 2022 para ser nosso servidor Windows.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/5afddbdf-9644-4204-885d-87638a5e37b2)
 
