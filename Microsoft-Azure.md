@@ -47,14 +47,13 @@ Segue nas screenshots abaixo um step by step das configurações utilizadas:
 * Step 4: Clique em avançar
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/365d6105-e5e0-4034-8585-0940eff6ab76)
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
 
 Abaixo, fiz o uso de tags alinhado ao nome e criação do projeto.
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/e69b95bf-9172-489b-8e40-39dd1f5d464f)
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bdc7827c-5e14-444f-9fb7-1d13b434fc20)
 
 Passando pela validação clique em criar e aguarde o recursos ficar disponível.
-
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bdc7827c-5e14-444f-9fb7-1d13b434fc20)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/eabaec7c-f749-4ad5-ba91-8686921e7613)
 
