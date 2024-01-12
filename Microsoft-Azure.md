@@ -97,11 +97,29 @@ Demais campos foi deixada a configuração Default.
 
 > ###  Discos
 
+No campo "Tipo de disco de SO" escolhi SSD Standard por se tratar de um projeto para estudos e treino. Os demais campos deixei as configurações padrão.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d1493d8a-a753-48f5-965c-bb5652cd8d08)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/f6f4033d-4b50-4735-a316-3054888e7ed4)
 
 > ###  Rede
+
+Nessa sessão teremos que escolher a rede, sub-rede e IP público que será alocada essa VM, caso não tenham sido criadas anteriormente, poderemos criar neste momento.
+
+* Step 1: Nome da rede virtual de acordo com o naming convention do azure.
+
+* Step 2: Sub-rede onde será alocada a VM
+
+* Step 3: Nesse exemplo eu criei um novo IP público.
+
+* Step 4: Nomear de acordo com o naming convention do azure.
+
+* Step 5: Para esse projeto escolhi o SKU básico.
+
+* Step 6: Atribuição estático
+
+Em "Opções de balanceamento de carga" escolhi nenhum.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/1c06034c-0cfa-48fc-87e5-3f0bcdd12803)
 
