@@ -89,8 +89,10 @@ No Campo "Imagem", escolhi Windows Servers 2022 para ser nosso servidor Windows.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/5afddbdf-9644-4204-885d-87638a5e37b2)
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/06a499c4-7bc5-4645-b5f1-d3d185aef612)
+No campo "tamanho" escolhi a memória com o melhor custo benefício para o desempenho do projeto.
+Demais campos foi deixada a configuração Default.
 
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/06a499c4-7bc5-4645-b5f1-d3d185aef612)
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/4a5c4d6a-bd8f-4a83-a812-0b29e5014ea6)
 
 > ###  Discos
