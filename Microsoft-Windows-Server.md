@@ -24,7 +24,13 @@ Em conexões de rede vamos iniciar a configuração do DNS local
 
 ## Instalando Active Directory (AD)
 
+Em Gerenciador do Servidor vamos iniciar a instalação do Active Directory
+* Step 1: Painel
+* Step 2: Adicionar funções e recursos
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/9647a64d-a107-4557-a9b2-b1f4def01c0f)
+
+Nas screenhots a seguir, utilizei as configurações default, clicando apenas em next, até a tela de funções do servidor.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bf008b19-7ddb-4780-8fd1-060fd59f0344)
 
@@ -34,6 +40,8 @@ Em conexões de rede vamos iniciar a configuração do DNS local
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d883d723-9833-4455-ba3d-b66c4ac2f97d)
 
+Nas funções abaixo escolhi Active Directory Domain Services, DHCP Server, DNS Server. Serviços de arquivo e armazenamento já está selecionado por default.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/6ed6842a-90a4-4210-add9-2d63c79d496b)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c8bf009d-3b8d-41c8-9b4f-2bf3d87b647f)
@@ -41,6 +49,8 @@ Em conexões de rede vamos iniciar a configuração do DNS local
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c3cbd40e-d1bd-4947-94bc-3f10fd6cd692)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/7d7be1c5-e440-48fe-bc0b-030e86393ba7)
+
+
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/2b34f07d-8182-4b5d-b9ee-8280a7bd9cbe)
 
