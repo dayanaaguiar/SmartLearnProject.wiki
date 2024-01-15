@@ -1,11 +1,13 @@
 ## Iniciando o Servidor
 
 Verificando se o Firewall do Windows encontra-se em modo Privado
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/92aa3662-4ff4-4731-85f0-123122b1c605)
 
 ## DNS
 
 Em conexões de rede vamos iniciar a configuração do DNS local
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c9f4c658-ca7d-4b43-9cc2-026645183615)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ff5b0769-15ac-4f58-a2cc-de4671a14c39)
