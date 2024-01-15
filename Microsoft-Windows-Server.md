@@ -1,11 +1,20 @@
 ## Iniciando o Servidor
 
+Verificando se o Firewall do Windows encontra-se em modo Privado
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/92aa3662-4ff4-4731-85f0-123122b1c605)
 
 ## DNS
+
+Em conexões de rede vamos iniciar a configuração do DNS local
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c9f4c658-ca7d-4b43-9cc2-026645183615)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ff5b0769-15ac-4f58-a2cc-de4671a14c39)
+
+* Step 1: Clicar em Internet Protocol Version (TCP/IPV4)
+* Step 2: Propriedades
+* Step 3: Nesse passo estará configurado para obter o IP automaticamente, clicar na opção para digitar o IP manualmente. Digitar o IP da VM que foi setado na criação da VM no Azure.
+* Step 4: Nesse passo colocar o endereço da VM que será nosso DNS, nesse caso essa VM será nosso Servidor DNS. Em Servidor DNS alternativo coloquei o endereço IP do google, pois ainda não tínhamos um servidor DSN alternativo, no momento dessa configuração.
+* Step 5: Clicar em OK e posteriormente Close.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/1426bdb3-2c31-4c24-8590-d04cace9ce66)
 
