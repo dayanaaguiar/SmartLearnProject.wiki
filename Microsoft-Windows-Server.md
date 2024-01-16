@@ -30,7 +30,7 @@ Em Gerenciador do Servidor vamos iniciar a instalação do Active Directory
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/9647a64d-a107-4557-a9b2-b1f4def01c0f)
 
-Nas screenhots a seguir, utilizei as configurações default, clicando apenas em next, até a tela de funções do servidor.
+Nas screenshots a seguir, utilizei as configurações default, clicando apenas em next, até a tela de funções do servidor.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/bf008b19-7ddb-4780-8fd1-060fd59f0344)
 
@@ -40,7 +40,7 @@ Nas screenhots a seguir, utilizei as configurações default, clicando apenas em
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d883d723-9833-4455-ba3d-b66c4ac2f97d)
 
-Nas funções abaixo escolhi Active Directory Domain Services, DHCP Server, DNS Server. Serviços de arquivo e armazenamento já está selecionado por default.
+Nas funções abaixo escolhi Active Directory Domain Services, DHCP Server e DNS Server, serviços de arquivo e armazenamento já está selecionado por default.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/6ed6842a-90a4-4210-add9-2d63c79d496b)
 
@@ -50,7 +50,8 @@ Nas funções abaixo escolhi Active Directory Domain Services, DHCP Server, DNS 
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/7d7be1c5-e440-48fe-bc0b-030e86393ba7)
 
-
+Em Recursos deixar os itens selecionados como padrão e clicar em Next.
+Nas próximas screenshots deixar as configurações default e clicar em Next até a tela de Confirmação, onde aparece um resumo de tudo que será instalado.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/2b34f07d-8182-4b5d-b9ee-8280a7bd9cbe)
 
@@ -61,6 +62,8 @@ Nas funções abaixo escolhi Active Directory Domain Services, DHCP Server, DNS 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a2a79687-1ff9-4a15-8319-b616252e486b)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/13ec9b42-c21a-499c-84d6-8e129f1d0cdd)
+
+
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b21f3744-f033-4bf2-8bd7-9407fe795406)
 
