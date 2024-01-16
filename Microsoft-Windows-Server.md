@@ -70,7 +70,16 @@ Nas screenshots abaixo clicar em Install e aguardar a mensagem após a instalaç
 
 ## Promovendo o Servidor a Domain Controller
 
+Depois da instalação do AD no Windows Server, vamos promover o nosso Servidor a Domain Controller, assim que reiniciarmos veremos um ícone de notificação no painel de controle, seguiremos os passos a seguir para iniciarmos as configurações:
+
+* Step 1: Clicar no ícone de notificações
+* Step 2: Clicar em "Promote this server to a domain controller"
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/01fc7202-3009-4295-8160-9ae827775535)
+
+* Step 1: Adicionar uma nova floresta
+* Step 2: Especificar o nome do domínio raiz 
+* Step 3: Clicar em Next para avançar ao próximo passo.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b1dde3d3-f868-4ace-8b00-b06b49da78ba)
 
