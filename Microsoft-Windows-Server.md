@@ -61,11 +61,12 @@ Nas próximas screenshots deixar as configurações default e clicar em Next at�
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a2a79687-1ff9-4a15-8319-b616252e486b)
 
+Nas screenshots abaixo clicar em Install e aguardar a mensagem após a instalação. Se tudo der certo, aparecerá a mensagem de "instalação bem-sucedida", clicar em Close e Reiniciar o Windows Server.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/13ec9b42-c21a-499c-84d6-8e129f1d0cdd)
 
-
-
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b21f3744-f033-4bf2-8bd7-9407fe795406)
+
 
 ## Promovendo o Servidor a Domain Controller
 
