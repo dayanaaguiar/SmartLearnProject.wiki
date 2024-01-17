@@ -91,15 +91,19 @@ Não vamos criar delegação DNS, portanto, clicar em Next para o próximo passo
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/152da4cf-93f5-4f79-97b2-41ca798eafa1)
 
-Nessa tela vamos inserir um nome de domínio NetBIOS e clicar em Next.
+Nessa tela vamos inserir um nome de domínio NetBIOS.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/7eb6b13a-f57a-4471-aa24-76f8c3bfeb6f)
 
-
+Na tela abaixo deixaremos as configurações default.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a6c6b83a-420b-428d-a88c-c1e16ee6b773)
 
+Revisar as configurações selecionadas nessa tela e clicar em Next para verificarmos se ocorreu algum erro.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/fbac24b5-73de-4723-8132-7abb2ba1f73c)
+
+Temos algumas informações a serem observadas, mas nada que impeça a instalação, pois apareceu a mensagem que os pré-requisitos foram aprovados para a instalação. Clicar em instalar e aguardar a reinicialização do sistema.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b6c07b64-53f0-440d-b538-d05e71bed310)
 
