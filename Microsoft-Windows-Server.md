@@ -103,7 +103,7 @@ Revisar as configurações selecionadas nessa tela e clicar em Next para verific
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/fbac24b5-73de-4723-8132-7abb2ba1f73c)
 
-Temos algumas informações a serem observadas, mas nada que impeça a instalação, pois apareceu a mensagem que os pré-requisitos foram aprovados para a instalação. Clicar em instalar e aguardar a reinicialização do sistema.
+Temos algumas informações a serem observadas, mas nada que impeça a instalação, pois apareceu a mensagem informando que os pré-requisitos foram aprovados para a instalação. Clicar em instalar e aguardar a reinicialização do sistema.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b6c07b64-53f0-440d-b538-d05e71bed310)
 
