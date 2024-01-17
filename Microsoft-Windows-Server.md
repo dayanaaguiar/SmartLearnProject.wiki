@@ -83,11 +83,19 @@ Depois da instalação do AD no Windows Server, vamos promover o nosso Servidor 
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b1dde3d3-f868-4ace-8b00-b06b49da78ba)
 
+Na screenshot abaixo utilizei as configurações default, preenchi apenas uma senha para o DSRM e cliquei em Next para avançar ao próximo passo.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/75e848ac-87cc-4788-92b0-444774021e3b)
+
+Não vamos criar delegação DNS, portanto, clicar em Next para o próximo passo.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/152da4cf-93f5-4f79-97b2-41ca798eafa1)
 
+Nessa tela vamos inserir um nome de domínio NetBIOS e clicar em Next.
+
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/7eb6b13a-f57a-4471-aa24-76f8c3bfeb6f)
+
+
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a6c6b83a-420b-428d-a88c-c1e16ee6b773)
 
