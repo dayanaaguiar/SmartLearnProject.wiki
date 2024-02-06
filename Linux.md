@@ -37,7 +37,7 @@
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/913fd64b-2d5c-4a7d-8ccc-852cbc327fe9)
 
-![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a1351d3d-6abb-4b07-8c83-2fc5abf2e321)
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/120289d7-cd31-4401-abba-cd8ff92b39e4)
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d3e6eeb5-de77-4434-a24c-8c383098a3b2)
 
