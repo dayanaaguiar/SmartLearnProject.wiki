@@ -132,7 +132,7 @@ Escolher tags que mais se identifique com o projeto e que facilite a identifica�
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/b39fb771-3fce-4c4a-b424-23b89191785b)
 
-### Implantação Realizada
+### Implantação da VM Realizada
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ecdefc79-a21e-49b6-b53b-7a7700a99bb0)
 
