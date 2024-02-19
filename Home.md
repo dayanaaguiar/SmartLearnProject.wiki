@@ -1,5 +1,4 @@
-![Wallpaper 2](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/3e7a7089-caa5-44ab-b7cd-ddd7ebb1943e)
-
+![wallpaper github](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/9ca66c50-4a7e-4a90-946e-05fa2ee0daf6)
 
 ##  Seja Bem-vindo ao SmartLearn Project! (Em desenvolvimento)
 
