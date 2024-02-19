@@ -1,4 +1,4 @@
-## Neste tutorial farei o deploy do Wordpress utilizando o Market place do Azure (Pass)
+## Neste tutorial farei o deploy do WordPress utilizando o Marketplace do Azure (Pass)
 
 Nesta página inicial clico em Create a resource, na barra de pesquisa digito Wordpress, seleciono WordPress on App Service, depois clico em Create.
 
