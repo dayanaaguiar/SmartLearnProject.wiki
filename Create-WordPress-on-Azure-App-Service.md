@@ -6,7 +6,7 @@ Nesta página inicial clico em Create a resource, na barra de pesquisa digito Wo
 
 
 Nas configurações abaixo, selecionar um grupo de recursos ou selecionar um novo, se for o caso.
-Em Hosting details escolha a região e de um nome para o seu web site. Optei pela região East Us 2 por ter o melhor custo e latência.
+Em Hosting details escolha a região e dê um nome para o seu web site. Optei pela região East Us 2 por ter o melhor custo e latência.
 Em Hosting Plans optei pelo plano Standard pelo custo benefício. Selecione o idioma do seu website e uma conta admin para acesso.
 
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/c1f290aa-7e68-41df-8ce8-4599e8482256)
