@@ -40,12 +40,11 @@ Quando clicarmos no link vai aparecer uma mensagem de que o WordPress está send
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ea3cb20d-8a50-4e77-a114-4bed94fe4ece)
 
 
-Assim que a página padrão aparecer.
-Na frente do domínio colocaremos /wp-admin para acessarmos as configurações da página.
+Assim que a página padrão aparecer, na frente do domínio colocaremos "/wp-admin" para acessarmos as configurações da página.
 https://slpwebapp.azurewebsites.net/wp-admin
 
 
-Abrindo a tela abaixo podemos personalizar o site, clicando em Aparência e depois em Adicionar novo tema.
+Quando abrir a tela abaixo podemos personalizar o site, clicando em Aparência e depois em Adicionar novo tema.
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/5ec277be-b2c0-4341-9dee-92c3a6bf3d9b)
 
 
