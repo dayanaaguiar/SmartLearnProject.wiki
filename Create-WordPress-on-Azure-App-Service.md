@@ -27,15 +27,22 @@ Em Review + create sempre faço uma revisão nas configurações selecionadas, e
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/d4788bdb-7d85-45ea-8a8d-15b74b27eda5)
 
 
-Com o deploy concluído, vou abrir a página Web criada.
-Clico em ir para o recurso.
 
+Com o deploy concluído, clico em ir para o recurso para abrir a página web criada.
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/412208ae-c0fc-4d05-abf9-08c19ce0b4fb)
 
 
-https://slpwebapp.azurewebsites.net/wp-admin
-Vai aparecer a informação abaixo de que está instalando o WordPress.
+Em Default domain clicar no link da página.
+![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/a46bc413-af45-40e0-b3e4-47640a35723a)
+
+
+Quando clicarmos no link vai aparecer uma mensagem de que o WordPress está sendo instalado.
 ![image](https://github.com/dayanaaguiar/SmartLearnProject/assets/132700797/ea3cb20d-8a50-4e77-a114-4bed94fe4ece)
+
+
+Assim que a página padrão aparecer.
+Na frente do domínio colocaremos /wp-admin para acessarmos as configurações da página.
+https://slpwebapp.azurewebsites.net/wp-admin
 
 
 Abrindo a tela abaixo podemos personalizar o site, clicando em Aparência e depois em Adicionar novo tema.
